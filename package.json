@@ -19,6 +19,11 @@
   "files": [
     "dist"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajat455/react-easy-dashboard.git"
+  },
+  "homepage": "https://github.com/rajat455/react-easy-dashboard#readme",
   "scripts": {
     "build": "vite build",
     "dev": "vite",
