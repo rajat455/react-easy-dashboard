@@ -31,7 +31,7 @@ export const colorPresets: ColorPresets[] = [
     { name: 'yellow', main: '#fda92d', light: "#FED680", dark: "#B66816", lighter: "#FEF4D4", darker: "#793908", contrastText: paletteGray[800] },
     { name: 'red', main: '#FF3030', light: "#FFC1AC", dark: "#B71833", lighter: "#FFE3D5", darker: "#7A0930", contrastText: "#FFFFFF" },
 ]
-export const getPalette = (colorPresets: ColorPresets[], themeMode: ThemeMode, themeColorPresets: ColorPreset, isContrast: boolean) => {
+export const getPalette  = (colorPresets: ColorPresets[], themeMode: ThemeMode, themeColorPresets: ColorPreset, isContrast: boolean) => {
     const primaryColor = colorPresets.find((c) => c.name === themeColorPresets) || colorPresets[0];
     return {
         mode: themeMode,
@@ -102,7 +102,6 @@ export const getPalette = (colorPresets: ColorPresets[], themeMode: ThemeMode, t
         },
         grey: { ...paletteGray },
         divider: alpha(paletteGray[500], 0.33),
-
     }
 }
 

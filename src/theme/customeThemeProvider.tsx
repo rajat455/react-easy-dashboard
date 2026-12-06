@@ -47,9 +47,9 @@ declare module '@mui/material' {
 export default function CustomeThemeProvider({ children }: Props) {
     const { settings } = useSettings()
     const { fonts, colorPresets } = useThemeOptions()
-    const { themeMode, themeColorPresets, themeFontSize, themeFont, isContrast } = settings;
+    const { themeMode, themeColorPreset, themeFontSize, themeFont, isContrast } = settings;
     let fontFamily = fonts.find((x) => x.name === themeFont) || fonts[0]
-    const palette = getPalette(colorPresets, themeMode, themeColorPresets, isContrast);
+    const palette = getPalette(colorPresets, themeMode, themeColorPreset, isContrast);
     const customShadows: any = getCustomShadows(palette);
     const baseTheme: any = React.useMemo(() => {
 
@@ -211,7 +211,7 @@ export default function CustomeThemeProvider({ children }: Props) {
             },
         };
         return theme;
-    }, [themeMode, themeColorPresets, themeFont, themeFontSize, isContrast]);
+    }, [themeMode, themeColorPreset, themeFont, themeFontSize, isContrast]);
 
     return (
         <StyledEngineProvider injectFirst>

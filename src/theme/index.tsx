@@ -12,7 +12,6 @@ interface Props {
     colorPresets: ColorPresets[];
 }
 
-
 const ThemeContext = createContext({
     fonts: F,
     colorPresets: C,

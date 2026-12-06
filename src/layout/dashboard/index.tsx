@@ -8,11 +8,11 @@ import { useSettings } from "../../context/settingContext";
 interface Props {
     children: ReactNode;
     onNavigate: (item: NavigationList) => void;
-    onHeaderAction: (action: React.MouseEvent<HTMLButtonElement>) => void;
+    toggleHeaderIcon: (action: React.MouseEvent<HTMLButtonElement>) => void;
     navigationList: NavigationList[]
 }
 
-function DashboardLayout({ navigationList, onHeaderAction, onNavigate, children }: Props) {
+function DashboardLayout({ navigationList, toggleHeaderIcon, onNavigate, children }: Props) {
     const { settings } = useSettings()
     const [navItem, setnavItem] = useState(navigationList[0])
     const [navList, setNavList] = useState(navigationList || [])
@@ -45,7 +45,7 @@ function DashboardLayout({ navigationList, onHeaderAction, onNavigate, children 
             }}>
                 <DashboardLayout.Header
                     onIconAction={(action) => {
-                        onHeaderAction(action)
+                        toggleHeaderIcon(action)
                     }}
                     title="Dashboard"
                     onNavigate={(item) => {

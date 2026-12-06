@@ -25,7 +25,7 @@ export default function SettingsDrawer({ open, onClose, onChangeSettings }: Prop
     const { settings, onChangeColor, toggleContrast, toggleFullScreen, toggleReverseLayout, onChangeFont, onChangeLayout, onChangeMode, onResetSettings, onResizeFont } = useSettings()
     onChangeSettings = onChangeSettings || function () { }
     const { fonts, colorPresets } = useThemeOptions()
-    const { reverseLayout, isContrast, isFullScreen, themeColorPresets, themeFont, themeFontSize, themeLayout, themeMode } = settings
+    const { reverseLayout, isContrast, isFullScreen, themeColorPreset, themeFont, themeFontSize, themeLayout, themeMode } = settings
 
 
     // console.log(colorPresets);
@@ -239,7 +239,7 @@ export default function SettingsDrawer({ open, onClose, onChangeSettings }: Prop
                                     px: 3.72,
                                     fontSize: 28,
                                     py: 2.25,
-                                    background: x.name === themeColorPresets ? alpha(x.main, 0.08) : "none",
+                                    background: x.name === themeColorPreset ? alpha(x.main, 0.08) : "none",
                                     overflow: "hidden",
                                     border: "none",
                                     color: x.main

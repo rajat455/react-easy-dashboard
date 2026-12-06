@@ -20,7 +20,7 @@ export interface Fonts {
 
 export interface SettingsValueProps {
   themeMode: ThemeMode;
-  themeColorPresets: ColorPreset;
+  themeColorPreset: ColorPreset;
   themeFont: string;
   themeFontSize: number;
   themeLayout: ThemeLayout;

@@ -1,6 +1,6 @@
 import './App.css'
 import { useState } from 'react'
-import { navConfig, ThemeProvider, DashboardLayout, SettingsDrawer, defaultImages, WelcomeBanner } from "react-easy-dashboard"
+import { navConfig, ThemeProvider, DashboardLayout, SettingsDrawer, CustomeDataGrid, defaultImages, WelcomeBanner } from "./index"
 import { Button, Chip, Container, Grid, IconButton, Typography } from '@mui/material'
 import { GridMoreVertIcon } from '@mui/x-data-grid'
 
@@ -8,7 +8,7 @@ function App() {
   const [openSettings, setOpenSettings] = useState(false)
   const settings = {
     themeMode: "light",
-    themeColorPresets: "default",
+    themeColorPreset: "default",
     themeFont: 'Public Sans',
     themeFontSize: 17,
     themeLayout: "vertical",
@@ -117,10 +117,10 @@ function App() {
 
 
   return (
-    <ThemeProvider fonts={[/**Include Fonts */]} colorPresets={[/**Include ColorPresets */]} settings={settings} >
+    <ThemeProvider fonts={[/**Include Fonts */ ]} colorPresets={[/**Include ColorPresets */]} settings={settings} >
       <DashboardLayout
         navigationList={navConfig}
-        onHeaderAction={(action) => {
+        toggleHeaderIcon={(action) => {
           const { id } = action.currentTarget
           switch (id) {
             case "#toggle_settings":

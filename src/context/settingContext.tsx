@@ -4,7 +4,7 @@ import { SettingsValueProps, ThemeLayout, ThemeMode } from "../theme/types";
 
 const initialState: SettingsValueProps = {
     themeMode: "light",
-    themeColorPresets: "default",
+    themeColorPreset: "default",
     themeFont: "Public Sans",
     themeFontSize: 17,
     themeLayout: "vertical",
