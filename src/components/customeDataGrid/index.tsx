@@ -144,6 +144,6 @@ CustomeDataGrid.TableFooter = ({ children, sx }: { children?: ReactNode, sx?: Sx
             View all
         </Button>}
     </Box>
-}
+};
 
-export default CustomeDataGrid;
+export default CustomeDataGrid
