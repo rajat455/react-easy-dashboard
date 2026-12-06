@@ -1,6 +1,6 @@
 import './App.css'
 import { useState } from 'react'
-import { navConfig, ThemeProvider, DashboardLayout, SettingsDrawer, CustomeDataGrid, defaultImages, WelcomeBanner } from "./index.js"
+import { navConfig, ThemeProvider, DashboardLayout, SettingsDrawer, CustomeDataGrid, defaultImages, WelcomeBanner } from "react-easy-dashboard"
 import { Button, Chip, Container, Grid, IconButton, Typography } from '@mui/material'
 import { GridMoreVertIcon } from '@mui/x-data-grid'
 

@@ -34,7 +34,8 @@
     "@iconify/react": "^6.0.2",
     "framer-motion": "^12.31.1",
     "iconify-icon": "^3.0.2",
-    "path": "^0.12.7"
+    "path": "^0.12.7",
+    "react-easy-dashboard": "^1.2.2"
   },
   "peerDependencies": {
     "@emotion/react": "^11.14.0",
